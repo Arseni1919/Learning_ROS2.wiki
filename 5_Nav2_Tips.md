@@ -11,6 +11,8 @@ This document provides a collection of useful tips, commands, and concepts for w
 
 ## Core Concepts
 
+![Screenshot from 2025-07-26 21-29-04.png](pics/Screenshot%20from%202025-07-26%2021-29-04.png)
+
 ### Required TF Transformations
 
 Nav2 requires the following transform tree to be published:
