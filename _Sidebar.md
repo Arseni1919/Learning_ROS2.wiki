@@ -1,6 +1,6 @@
 # 📚 Wiki Navigation
 
-- [Home](Home.md)
-- [Installations](1_Installations.md)
+- [Home](Home)
+- [Installations](1_Installations)
 - [ROS.md](ROS)
-- [Nav2](2_Nav2.md)
+- [Nav2](2_Nav2)
