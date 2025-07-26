@@ -1,0 +1,82 @@
+# Nav2 Tips
+
+This document provides a collection of useful tips, commands, and concepts for working with the ROS 2 Navigation Stack (Nav2).
+
+## Tutorials and Documentation
+
+- **Behavior Tree (BT) Tutorials**: [Getting Started with Behavior Trees](https://www.behaviortree.dev/docs/tutorial-basics/tutorial_01_first_tree)
+- **Configuring EKF (robot_localization)**: [EKF Configuration Guide](https://docs.ros.org/en/melodic/api/robot_localization/html/configuring_robot_localization.html)
+- **Sample EKF Configuration**: [ekf.yaml on GitHub](https://github.com/cra-ros-pkg/robot_localization/blob/rolling-devel/params/ekf.yaml)
+- **Preparing Sensor Data for robot_localization**: [Sensor Data Preparation Guide](https://docs.ros.org/en/melodic/api/robot_localization/html/preparing_sensor_data.html#odometry)
+
+## Core Concepts
+
+### Required TF Transformations
+
+Nav2 requires the following transform tree to be published:
+
+```
+map → odom → base_link → <sensor_frame>
+```
+
+- `map → odom`: Usually published by a localization system like AMCL or SLAM.
+- `odom → base_link`: Published by an odometry source (e.g., wheel encoders, IMU).
+- `base_link → <sensor_frame>`: Published by a `robot_state_publisher` based on your URDF.
+
+### Costmap Layers
+
+The costmap consists of multiple layers that contribute to a cell's overall cost. The package is plugin-based, allowing for custom layers.
+
+- **Static Layer**: Represents the static map, usually from a SLAM-generated map published to the `/map` topic.
+- **Obstacle Layer**: Includes objects detected by sensors publishing `LaserScan` or `PointCloud2` messages.
+- **Voxel Layer**: Similar to the obstacle layer but handles 3D data from `LaserScan` or `PointCloud2`.
+- **Range Layer**: Incorporates information from sonar and infrared sensors.
+- **Inflation Layer**: Adds a cost buffer around lethal obstacles to account for the robot's geometry and prevent collisions.
+
+### Robot Footprint
+
+The robot's footprint can be defined in two ways:
+
+- `robot_radius`: A simple circular approximation.
+- `footprint`: A more accurate polygon representing the robot's actual shape.
+
+If both are defined, the `footprint` polygon is used. The footprint can be dynamically updated via the `~/footprint` topic to reflect changes in the robot's shape (e.g., moving a manipulator).
+
+## Launching and Running
+
+### Launching SLAM
+
+To bring up `slam_toolbox` for mapping:
+
+```bash
+ros2 launch slam_toolbox online_async_launch.py use_sim_time:=true
+```
+
+### Launching Nav2 Stack
+
+To launch the full Nav2 stack, run these commands in order, waiting for each to initialize:
+
+1.  **Launch Robot Description, RViz, and Gazebo**:
+    ```bash
+    ros2 launch ros_gz_example_bringup diff_drive.launch.py
+    ```
+
+2.  **Launch SLAM Toolbox** (wait for "Registering sensor" in the logs):
+    ```bash
+    ros2 launch slam_toolbox online_async_launch.py use_sim_time:=true
+    ```
+
+3.  **Launch Nav2** (wait for "Creating bond timer" in the logs):
+    ```bash
+    ros2 launch nav2_bringup navigation_launch.py use_sim_time:=true
+    ```
+
+## Visualization
+
+### Visualizing Costmap Voxels
+
+To visualize the voxel representation of detected objects in RViz, run:
+
+```bash
+ros2 run nav2_costmap_2d nav2_costmap_2d_markers voxel_grid:=/local_costmap/voxel_grid visualization_marker:=/my_marker
+```
