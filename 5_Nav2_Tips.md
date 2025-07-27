@@ -82,3 +82,9 @@ To visualize the voxel representation of detected objects in RViz, run:
 ```bash
 ros2 run nav2_costmap_2d nav2_costmap_2d_markers voxel_grid:=/local_costmap/voxel_grid visualization_marker:=/my_marker
 ```
+
+## Nav2 Nodes
+
+### Round Robin
+
+[Nav2 Docs | Control: RoundRobin](https://docs.nav2.org/behavior_trees/overview/nav2_specific_nodes.html#control-roundrobin)
