@@ -88,3 +88,16 @@ ros2 run nav2_costmap_2d nav2_costmap_2d_markers voxel_grid:=/local_costmap/voxe
 ### Round Robin
 
 [Nav2 Docs | Control: RoundRobin](https://docs.nav2.org/behavior_trees/overview/nav2_specific_nodes.html#control-roundrobin)
+
+
+## Profiling
+- Run:
+```bash
+valgrind --tool=callgrind ros2 run <package> <executable>
+```
+- Run your ROS2 scenario (publish topics, call services, etc.)
+- Stop profiling with callgrind_control -d or Ctrl+C
+- Run:
+```bash
+kcachegrind callgrind.out.<pid> to analyze results
+```
