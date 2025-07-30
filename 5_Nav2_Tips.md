@@ -101,3 +101,27 @@ valgrind --tool=callgrind ros2 run <package> <executable>
 ```bash
 kcachegrind callgrind.out.<pid> to analyze results
 ```
+
+
+## Essential Nav2 Documentation
+
+### General Tutorials
+
+- **[Rotation Shim Controller](https://docs.nav2.org/tutorials/docs/using_shim_controller.html)**: Rotate in place before movement
+- **[Dynamic Object Following](https://docs.nav2.org/tutorials/docs/navigation2_dynamic_point_following.html)**: A simple BT structure to follow somebody
+- **[Keepout Zones Filter](https://docs.nav2.org/tutorials/docs/navigation2_with_keepout_filter.html)**: Filter for costmaps to define no-go areas
+- **[Speed Limits Filter](https://docs.nav2.org/tutorials/docs/navigation2_with_speed_filter.html)**: Filter for costmaps to enforce speed restrictions
+- **[Docking Server](https://docs.nav2.org/tutorials/docs/using_docking.html)**: Automated docking capabilities
+- **[Adding a Smoother to BT](https://docs.nav2.org/tutorials/docs/adding_smoother.html)**: Adding a smoother right after Path Planner completes
+- **[Collision Monitor](https://docs.nav2.org/tutorials/docs/using_collision_monitor.html)**: Real-time collision detection and response
+- **[Denoise Layer](https://docs.nav2.org/tutorials/docs/filtering_of_noise-induced_obstacles.html)**: Filtering noise-induced obstacles ([Config Guide](https://docs.nav2.org/configuration/packages/costmap-plugins/denoise.html#denoise))
+- **[Camera Calibration](https://docs.nav2.org/tutorials/docs/camera_calibration.html)**: Camera setup and calibration procedures
+- **[Profiling](https://docs.nav2.org/tutorials/docs/get_profile.html)**: Performance analysis and optimization
+- **[Docker in ROS](https://docs.nav2.org/tutorials/docs/docker_dev.html)**: Development environment setup with Docker
+
+### Core Documentation
+
+- **[Configuration Guide](https://docs.nav2.org/configuration/index.html)**: Comprehensive configuration reference for all Nav2 components
+- **[Behavior Trees](https://docs.nav2.org/behavior_trees/index.html)**: Complete guide to Nav2's behavior tree system
+- **[Navigation Plugins](https://docs.nav2.org/plugins/index.html)**: Available plugins and how to create custom ones
+- **[Simple Commander API](https://docs.nav2.org/commander_api/index.html)**: Python API for programmatic navigation control 
