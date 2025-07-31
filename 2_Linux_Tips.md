@@ -1,3 +1,5 @@
+[🏠 Home](Home.md)
+
 # Linux Tips
 
 A collection of useful commands and tips for working with Linux.
@@ -100,3 +102,7 @@ This example prepends a new directory to the `PATH`, so the system will look in 
 ```bash
 export PATH="/opt/ros/indigo/bin:$PATH"
 ```
+
+---
+
+[🏠 Home](Home.md)

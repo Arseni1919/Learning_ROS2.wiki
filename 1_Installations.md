@@ -1,3 +1,5 @@
+[🏠 Home](Home.md)
+
 # Installations 
 
 ## UBUNTU 24 + ROS2 Jazzy + Nav2
@@ -71,7 +73,11 @@ ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False
 
 Additional important installations:
 To install gedit: sudo apt update && sudo apt install gedit
-To isntall Groot2: https://www.behaviortree.dev/groot/ 
+To isntall Groot2: https://www.behaviortree.dev/groot/
+
+---
+
+[🏠 Home](Home.md) 
 
 
 
