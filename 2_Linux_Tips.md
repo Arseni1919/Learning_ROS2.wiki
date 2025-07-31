@@ -1,4 +1,4 @@
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/Arseni1919/Learning_ROS2/wiki/Home)
 
 # Linux Tips
 
@@ -105,4 +105,4 @@ export PATH="/opt/ros/indigo/bin:$PATH"
 
 ---
 
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/Arseni1919/Learning_ROS2/wiki/Home)

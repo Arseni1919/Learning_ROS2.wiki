@@ -1,4 +1,4 @@
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/Arseni1919/Learning_ROS2/wiki/Home)
 
 # ROS 2 Tips
 
@@ -268,4 +268,4 @@ ros2 bag play --publish-service-requests <bag_file_name>
 
 ---
 
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/Arseni1919/Learning_ROS2/wiki/Home)

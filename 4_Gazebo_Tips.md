@@ -1,4 +1,4 @@
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/Arseni1919/Learning_ROS2/wiki/Home)
 
 # Gazebo Tips
 
@@ -26,4 +26,4 @@ Replace `</topic>` with the name of the topic you want to inspect.
 
 ---
 
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/Arseni1919/Learning_ROS2/wiki/Home)

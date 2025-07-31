@@ -1,4 +1,4 @@
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/Arseni1919/Learning_ROS2/wiki/Home)
 
 # Nav2 Tips
 
@@ -130,4 +130,4 @@ kcachegrind callgrind.out.<pid> to analyze results
 
 ---
 
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/Arseni1919/Learning_ROS2/wiki/Home)

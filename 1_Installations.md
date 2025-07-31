@@ -1,4 +1,4 @@
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/Arseni1919/Learning_ROS2/wiki/Home)
 
 # Installations 
 
@@ -77,7 +77,7 @@ To isntall Groot2: https://www.behaviortree.dev/groot/
 
 ---
 
-[🏠 Home](Home.md) 
+[🏠 Home](https://github.com/Arseni1919/Learning_ROS2/wiki/Home) 
 
 
 
